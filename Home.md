@@ -1,3 +1,23 @@
+How to caption images
+---------------------
+They should be cell outputs. The cell metadata should have,
+
+```javascript
+{
+  "trusted": true,
+  "label": "fig:somelabel",
+  "caption": "A captioned SVG"
+}
+```
+
+Then, make sure your config file has,
+
+```python
+import dissertate
+c.Exporter.template_file = dissertate.markdown_template_path()
+```
+
+
 Notes
 -----
 
