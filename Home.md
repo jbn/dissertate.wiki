@@ -1,6 +1,4 @@
-# Welcome to the dissertate wiki!
-
-## Ideas for Conventions
+# Ideas for Conventions
 
 - All bibliography files are in `.bib` files
 - You can export a flattened bibliography
@@ -11,7 +9,7 @@
     - `/realtive'
 - You can search and compile searching
 
-## Ideas for Bibliography Tools
+# Ideas for Bibliography Tools
 
 - add code to do SHA1 filename collision checking
 - add code to export flattend bibliography string
